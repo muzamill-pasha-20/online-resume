@@ -1,133 +1,58 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Professional profile and resume of Muzamill Pasha, Computer Science Engineering student at BGS College of Engineering and Technology.">
-  <meta name="author" content="Muzamill Pasha">
-  <meta name="robots" content="index, follow">
-  <meta name="format-detection" content="telephone=no">
-  <title>Muzamill Pasha | Professional Profile</title>
-  <style>
-    :root { color-scheme: light; --ink:#17213b; --muted:#52617c; --line:#dce4f1; --accent:#465fe8; --accent-dark:#273db5; --paper:#fff; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body {
-      margin:0; padding:42px 18px; color:var(--ink);
-      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      line-height:1.62;
-      background:
-        radial-gradient(ellipse at 8% 5%,rgba(98,124,255,.24),transparent 36%),
-        radial-gradient(ellipse at 95% 18%,rgba(91,211,225,.22),transparent 32%),
-        linear-gradient(135deg,#e8edff 0%,#f4f7ff 48%,#e4f7f7 100%);
-      -webkit-font-smoothing:antialiased;
-    }
-    .page { width:min(900px,100%); margin:0 auto; padding:clamp(26px,5vw,58px); background:var(--paper); border:1px solid rgba(255,255,255,.8); border-radius:22px; box-shadow:0 24px 80px rgba(35,55,110,.13); }
-    header { padding-bottom:26px; border-bottom:2px solid var(--ink); }
-    h1 { margin:0; font-size:clamp(2.35rem,6vw,4rem); line-height:1.06; letter-spacing:-.055em; font-weight:800; }
-    .role { margin:14px 0 10px; color:var(--accent-dark); font-size:clamp(1.05rem,2.4vw,1.35rem); font-weight:650; }
-    .contact { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:17px; color:var(--muted); font-size:.94rem; }
-    a { color:var(--accent-dark); text-decoration-thickness:1px; text-underline-offset:3px; }
-    a:hover { color:#172b91; }
-    main { padding-top:8px; }
-    section { margin-top:28px; break-inside:avoid; }
-    h2 { margin:0 0 12px; padding-bottom:7px; border-bottom:1px solid var(--line); color:var(--ink); font-size:1.12rem; letter-spacing:.015em; text-transform:uppercase; }
-    p { margin:0 0 10px; }
-    .item { margin:0 0 17px; }
-    .item:last-child { margin-bottom:0; }
-    .item-title { margin:0; font-size:1.02rem; font-weight:750; }
-    .item-meta { margin:2px 0 7px; color:var(--muted); font-size:.93rem; }
-    ul { margin:7px 0 0; padding-left:21px; }
-    li { margin:4px 0; padding-left:3px; }
-    .skills { display:block; }
-    .skill-group { padding:7px 0; border-bottom:1px solid var(--line); }
-    .skill-group strong { display:inline; margin-right:6px; }
-    .skill-group span { color:var(--muted); }
-    footer { margin-top:34px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; text-align:center; }
-    .actions { display:flex; justify-content:flex-end; margin-bottom:14px; }
-    .print-button { border:0; border-radius:999px; padding:10px 17px; color:#fff; background:var(--accent-dark); font:inherit; font-size:.9rem; font-weight:650; cursor:pointer; }
-    .print-button:hover { background:#172b91; }
-    @media (max-width:600px) { body { padding:14px 10px; } .page { border-radius:14px; padding:25px 21px; } .actions { justify-content:stretch; } .print-button { width:100%; } }
-    @media print {
-      @page { size:A4; margin:14mm 15mm; }
-      body { padding:0; background:#fff; color:#111; font-size:10.5pt; }
-      .page { width:100%; padding:0; border:0; border-radius:0; box-shadow:none; }
-      .actions { display:none; } a { color:#111; text-decoration:none; }
-      header { border-color:#222; } h2 { color:#111; } section { margin-top:19px; }
-      .contact,.item-meta,.skill-group span,footer { color:#333; }
-      * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Muzamill Pasha — Computer Science Engineering student, student leader and technology enthusiast based in Bengaluru, India.">
+<meta name="author" content="Muzamill Pasha">
+<meta name="theme-color" content="#0b1020">
+<title>Muzamill Pasha — Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#111a2d;--panel2:#151f35;--ink:#f4f7ff;--muted:#a8b3c9;--line:rgba(202,216,244,.14);--lime:#c6f36b;--cyan:#73e0df;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 82% 4%,rgba(49,110,130,.2),transparent 30%),radial-gradient(ellipse at 8% 24%,rgba(83,83,170,.18),transparent 34%),var(--bg);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.1rem;font-weight:850;letter-spacing:-.04em}.brand span{color:var(--lime)}.nav-links{display:flex;gap:27px;color:var(--muted);font-size:.9rem}.nav-links a:hover{color:var(--lime)}.nav-cta{border:1px solid rgba(198,243,107,.55);padding:8px 15px;border-radius:999px;color:var(--lime);font-size:.88rem;font-weight:700}
+.hero{min-height:690px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:55px;padding-top:72px;padding-bottom:92px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--lime);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:27px;height:1px;background:var(--lime)}h1{font-size:clamp(3.4rem,8vw,6.7rem);line-height:.98;letter-spacing:-.075em;margin:23px 0 22px;font-weight:850}.hero h1 em{font-style:normal;color:var(--lime)}.intro{max-width:650px;color:var(--muted);font-size:1.14rem}.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;font-weight:750;font-size:.93rem;border:1px solid var(--line)}.btn.primary{background:var(--lime);color:#101827;border-color:var(--lime)}.btn.secondary:hover{border-color:var(--cyan);color:var(--cyan)}.hero-card{position:relative;padding:30px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,rgba(28,42,68,.92),rgba(14,23,41,.94));box-shadow:0 30px 90px rgba(0,0,0,.25);overflow:hidden}.hero-card:after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:rgba(115,224,223,.09);right:-80px;top:-90px;filter:blur(3px)}.monogram{width:78px;height:78px;border-radius:23px;background:linear-gradient(135deg,var(--lime),var(--cyan));display:grid;place-items:center;color:#101827;font-size:2rem;font-weight:900;letter-spacing:-.08em}.hero-card h2{font-size:1.35rem;margin:22px 0 5px}.hero-card p{color:var(--muted);margin:0}.stat-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:27px}.stat{padding:14px;border:1px solid var(--line);border-radius:15px}.stat strong{display:block;font-size:1.25rem;color:var(--lime)}.stat span{font-size:.78rem;color:var(--muted)}
+section{padding:80px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}.section-kicker{color:var(--lime);font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4.5vw,3.3rem);line-height:1.08;letter-spacing:-.06em;margin:8px 0 0}.section-head p{max-width:470px;color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.about-copy{font-size:1.08rem;color:var(--muted)}.about-copy strong{color:var(--ink)}.principles{display:grid;gap:12px}.principle{padding:19px 20px;border:1px solid var(--line);border-radius:17px;background:rgba(17,26,45,.65)}.principle b{display:block;margin-bottom:4px}.principle span{color:var(--muted);font-size:.92rem}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{min-height:310px;padding:27px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(155deg,rgba(21,31,53,.95),rgba(14,22,39,.92));display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.project:hover{transform:translateY(-4px);border-color:rgba(198,243,107,.55)}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.tag{display:inline-block;padding:5px 10px;border-radius:999px;background:rgba(198,243,107,.1);color:var(--lime);font-size:.73rem;font-weight:750}.project-no{color:#66738c;font-size:.83rem;font-weight:800}.project h3{font-size:1.55rem;letter-spacing:-.04em;margin:25px 0 8px}.project p{color:var(--muted);margin:0}.project ul{padding-left:19px;color:var(--muted);margin:14px 0 20px}.project li{margin:4px 0}.project-foot{margin-top:auto;color:var(--cyan);font-size:.85rem;font-weight:750}
+.timeline{display:grid;gap:0}.timeline-item{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:25px 0;border-bottom:1px solid var(--line)}.timeline-date{color:var(--lime);font-size:.83rem;font-weight:750}.timeline-item h3{margin:0;font-size:1.13rem}.timeline-item .org{color:var(--cyan);font-size:.9rem;margin:3px 0 7px}.timeline-item p{color:var(--muted);margin:0}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{padding:21px;border:1px solid var(--line);border-radius:17px;background:rgba(17,26,45,.65)}.skill h3{font-size:1rem;margin:0 0 9px}.skill p{color:var(--muted);font-size:.91rem;margin:0}
+.contact-panel{padding:clamp(28px,5vw,55px);border-radius:26px;background:linear-gradient(120deg,rgba(198,243,107,.12),rgba(115,224,223,.08));border:1px solid rgba(198,243,107,.25)}.contact-panel h2{font-size:clamp(2.1rem,5vw,3.8rem);letter-spacing:-.06em;line-height:1.05;margin:10px 0 14px}.contact-panel p{max-width:620px;color:var(--muted)}.contact-panel .btn{margin-top:14px}
+footer{padding:28px 0 40px;color:#75829b;font-size:.83rem;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:75px}.hero-card{max-width:520px}.about-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:13px}.skill-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav-inner{height:65px}.nav-links{display:none}.hero{padding-top:62px;padding-bottom:65px}h1{font-size:3.45rem}.project-grid,.skill-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:7px}section{padding:62px 0}footer{display:block}footer span{display:block;margin-top:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
 </head>
 <body>
-  <div class="page">
-    <div class="actions"><button class="print-button" type="button" onclick="window.print()">Print / Save as PDF</button></div>
-    <header>
-      <h1>Muzamill Pasha</h1>
-      <p class="role">Computer Science Engineering Student</p>
-      <div class="contact">
-        <span>Bengaluru, Karnataka, India</span>
-        <a href="https://www.linkedin.com/in/muzamill-pasha-259507387/" rel="me">LinkedIn Profile</a>
-      </div>
-    </header>
-    <main>
-      <section aria-labelledby="summary-heading">
-        <h2 id="summary-heading">Professional Summary</h2>
-        <p>Computer Science Engineering student at BGS College of Engineering and Technology with an interest in technology, innovation, collaborative problem-solving and continuous learning. Student leader serving as Chairperson of the Salesforce Campus Club, with participation in the 2026 NASA Space Apps Challenge and foundational learning in Unix.</p>
-      </section>
-      <section aria-labelledby="leadership-heading">
-        <h2 id="leadership-heading">Leadership Experience</h2>
-        <div class="item">
-          <p class="item-title">Chairperson — Salesforce Campus Club</p>
-          <p class="item-meta">BGS College of Engineering and Technology</p>
-          <ul>
-            <li>Support the growth of a campus community focused on technology learning, collaboration and innovation.</li>
-            <li>Encourage students to explore the Salesforce ecosystem, industry-relevant skills and learning opportunities.</li>
-          </ul>
-        </div>
-      </section>
-      <section aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Projects and Innovation</h2>
-        <div class="item">
-          <p class="item-title">Project ASTRA — Astronomical Satellite Tracking and Retrieval Architecture</p>
-          <p class="item-meta">NASA Space Apps Challenge 2026 | Team project</p>
-          <ul>
-            <li>Participated in a collaborative challenge focused on satellite tracking and orbital analysis.</li>
-            <li>The project included an Orbital Simulator designed to visualise satellite motion, orbital paths and positioning.</li>
-            <li>Applied creative thinking, exploration and collaborative problem-solving to a space-technology challenge.</li>
-          </ul>
-        </div>
-      </section>
-      <section aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
-        <div class="item">
-          <p class="item-title">Computer Science Engineering</p>
-          <p class="item-meta">BGS College of Engineering and Technology</p>
-        </div>
-      </section>
-      <section aria-labelledby="certifications-heading">
-        <h2 id="certifications-heading">Certifications and Recognition</h2>
-        <div class="item">
-          <p class="item-title">Galactic Problem Solver</p>
-          <p class="item-meta">NASA Space Apps Challenge 2026 | Participation recognition</p>
-        </div>
-        <div class="item">
-          <p class="item-title">Introduction to Unix</p>
-          <p class="item-meta">Infosys Springboard | September 2026</p>
-          <ul><li>Completed foundational learning in the Unix operating system and command-line environment.</li></ul>
-        </div>
-      </section>
-      <section aria-labelledby="skills-heading">
-        <h2 id="skills-heading">Core Competencies</h2>
-        <div class="skills">
-          <div class="skill-group"><strong>Technical Foundations</strong><span>Unix fundamentals, operating-system concepts, command-line environment</span></div>
-          <div class="skill-group"><strong>Professional Skills</strong><span>Problem-solving, teamwork, collaboration, continuous learning</span></div>
-          <div class="skill-group"><strong>Leadership</strong><span>Student community leadership, learning initiatives, peer engagement</span></div>
-          <div class="skill-group"><strong>Areas of Interest</strong><span>Computer science, space technology, innovation and emerging technologies</span></div>
-        </div>
-      </section>
-    </main>
-    <footer>Professional profile · Muzamill Pasha · Bengaluru, India</footer>
-  </div>
+<nav aria-label="Main navigation"><div class="wrap nav-inner"><a class="brand" href="#home">MP<span>.</span></a><div class="nav-links"><a href="#about">About</a><a href="#work">Projects</a><a href="#journey">Journey</a><a href="#skills">Skills</a></div><a class="nav-cta" href="#contact">Let's connect ↗</a></div></nav>
+<main>
+<header class="wrap hero" id="home">
+<div><div class="eyebrow">Computer Science · Bengaluru, India</div><h1>Curious mind.<br><em>Builder's</em> mindset.</h1><p class="intro">I'm Muzamill Pasha — a Computer Science Engineering student interested in building useful technology, exploring new ideas and bringing people together through collaboration.</p><div class="hero-actions"><a class="btn primary" href="#work">Explore my work ↓</a><a class="btn secondary" href="https://www.linkedin.com/in/muzamill-pasha-259507387/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div></div>
+<aside class="hero-card" aria-label="Profile snapshot"><div class="monogram" aria-hidden="true">MP</div><h2>Muzamill Pasha</h2><p>Computer Science Engineering Student</p><div class="stat-list"><div class="stat"><strong>01</strong><span>Student leadership role</span></div><div class="stat"><strong>ASTRA</strong><span>Space-tech challenge project</span></div><div class="stat"><strong>Build</strong><span>Learn by creating</span></div><div class="stat"><strong>Explore</strong><span>Technology & innovation</span></div></div></aside>
+</header>
+<section id="about"><div class="wrap"><div class="section-head"><div><div class="section-kicker">A little about me</div><h2>Learning with intent.<br>Creating with purpose.</h2></div><p>I enjoy the space where technology, problem-solving and people come together.</p></div><div class="about-grid"><div class="about-copy"><p>I'm pursuing <strong>Computer Science Engineering at BGS College of Engineering and Technology</strong>. Alongside my academic journey, I serve as the <strong>Chairperson of the Salesforce Campus Club</strong>, a role that connects me with student learning and technology communities.</p><p>Taking part in the <strong>NASA Space Apps Challenge 2026</strong> gave me an opportunity to collaborate on a space-technology problem and explore how simulation can make complex ideas easier to understand.</p><p>I'm continuing to strengthen my technical foundations, learn from hands-on experiences and take on projects that challenge the way I think.</p></div><div class="principles"><div class="principle"><b>Stay curious</b><span>Ask better questions and keep exploring unfamiliar technologies.</span></div><div class="principle"><b>Build together</b><span>Value teamwork, shared learning and different perspectives.</span></div><div class="principle"><b>Make it useful</b><span>Focus on clear problems and thoughtful, practical solutions.</span></div></div></div></div></section>
+<section id="work"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Selected work</div><h2>Ideas in motion.</h2></div><p>A mix of collaborative challenge work and product thinking. Project status is labelled transparently.</p></div><div class="project-grid">
+<article class="project"><div class="project-top"><span class="tag">Challenge project · 2026</span><span class="project-no">01 / 02</span></div><h3>Project ASTRA</h3><p><strong>Astronomical Satellite Tracking and Retrieval Architecture</strong></p><p style="margin-top:12px">A team project developed in the context of the NASA Space Apps Challenge 2026, exploring satellite tracking and orbital visualisation.</p><ul><li>Includes an Orbital Simulator to visualise satellite motion and orbital paths.</li><li>Explores ways to make orbital behaviour easier to understand through visual simulation.</li></ul><div class="project-foot">Team collaboration · Space technology</div></article>
+<article class="project"><div class="project-top"><span class="tag">Product concept · UX/UI</span><span class="project-no">02 / 02</span></div><h3>NEXA</h3><p><strong>Every Ride. One Smart Choice.</strong></p><p style="margin-top:12px">A ride-comparison app concept that brings multiple mobility providers into one decision-making experience.</p><ul><li>Compares ride options, prices and journey details in one place.</li><li>Concept features include AI SmartPick, safety tools and rewards.</li></ul><div class="project-foot">Product thinking · Interface design concept</div></article>
+</div></div></section>
+<section id="journey"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Experience & learning</div><h2>The journey so far.</h2></div><p>Leadership, collaborative challenges and continuous technical learning.</p></div><div class="timeline">
+<div class="timeline-item"><div class="timeline-date">2026</div><div><h3>Chairperson — Salesforce Campus Club</h3><div class="org">BGS College of Engineering and Technology</div><p>Student leadership role focused on supporting a campus technology-learning community.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">2026</div><div><h3>Galactic Problem Solver</h3><div class="org">NASA Space Apps Challenge</div><p>Recognition associated with participation in a collaborative space-technology challenge through Project ASTRA.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">September 2026</div><div><h3>Introduction to Unix</h3><div class="org">Infosys Springboard</div><p>Completed foundational learning in the Unix operating system and command-line environment.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">Academic journey</div><div><h3>Computer Science Engineering</h3><div class="org">BGS College of Engineering and Technology</div><p>Building a foundation in computer science and exploring practical applications of technology.</p></div></div>
+</div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Capabilities</div><h2>What I'm growing.</h2></div><p>A grounded snapshot of current interests and demonstrated areas of involvement.</p></div><div class="skill-grid">
+<div class="skill"><h3>Technical foundations</h3><p>Unix fundamentals, operating-system concepts and command-line environment.</p></div>
+<div class="skill"><h3>Problem-solving</h3><p>Exploring complex challenges, breaking down ideas and learning through projects.</p></div>
+<div class="skill"><h3>Leadership & teamwork</h3><p>Student community leadership, collaboration and peer engagement.</p></div>
+<div class="skill"><h3>Product thinking</h3><p>Problem framing, feature planning and user-focused app concepts.</p></div>
+<div class="skill"><h3>Technology interests</h3><p>Computer science, space technology, mobility and emerging technologies.</p></div>
+<div class="skill"><h3>Continuous learning</h3><p>Building knowledge through coursework, online learning and hands-on exploration.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact-panel"><div class="section-kicker">Start a conversation</div><h2>Good ideas grow<br>when we connect.</h2><p>Interested in technology, student communities, collaborative projects or learning opportunities? I'd be glad to connect and exchange ideas.</p><a class="btn primary" href="https://www.linkedin.com/in/muzamill-pasha-259507387/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div></div></section>
+</main>
+<footer class="wrap"><span>© <span id="year">2026</span> Muzamill Pasha</span><span>Designed as a living portfolio · Bengaluru, India</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
